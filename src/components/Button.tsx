@@ -11,11 +11,11 @@ const base =
   'relative inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-[var(--radius-xs)] font-sans font-medium tracking-[0.01em] transition-[background-color,color,border-color,transform,box-shadow] duration-[var(--duration-fast)] ease-[var(--ease-out-soft)] active:translate-y-px disabled:pointer-events-none disabled:opacity-45 aria-disabled:pointer-events-none aria-disabled:opacity-45'
 
 const variants: Record<ButtonVariant, string> = {
-  solid: 'bg-ink text-paper hover:bg-ink-2 active:bg-black',
+  solid: 'bg-ink text-paper hover:bg-ink-2 active:bg-ink-active',
   outline: 'border border-ink/80 text-ink hover:bg-ink hover:text-paper',
   ghost: 'text-ink hover:bg-sand active:bg-line',
-  light: 'bg-paper text-ink hover:bg-white on-dark',
-  'outline-light': 'border border-white/70 text-white hover:bg-white hover:text-ink on-dark',
+  light: 'bg-paper text-ink hover:bg-elevated on-dark',
+  'outline-light': 'border border-white/70 text-white hover:bg-elevated hover:text-ink on-dark',
 }
 
 const sizes: Record<ButtonSize, string> = {
@@ -82,8 +82,8 @@ export function IconButton({
       className={cx(
         'inline-flex shrink-0 items-center justify-center rounded-full transition-[background-color,color,transform] duration-[var(--duration-fast)] active:scale-95 disabled:pointer-events-none disabled:opacity-40',
         size === 'md' ? 'size-11' : 'size-10',
-        tone === 'default' && 'border border-line bg-surface text-ink hover:border-line-strong hover:bg-white',
-        tone === 'glass' && 'bg-white/85 text-ink shadow-sm backdrop-blur hover:bg-white',
+        tone === 'default' && 'border border-line bg-surface text-ink hover:border-line-strong hover:bg-elevated',
+        tone === 'glass' && 'bg-elevated/85 text-ink shadow-sm backdrop-blur hover:bg-elevated',
         tone === 'ink' && 'bg-ink/55 text-white backdrop-blur hover:bg-ink/75 on-dark',
         tone === 'bare' && 'text-current hover:bg-current/10',
         className,

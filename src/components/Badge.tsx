@@ -8,7 +8,7 @@ const tones: Record<BadgeTone, string> = {
   neutral: 'bg-sand text-ink-2',
   brass: 'bg-brass-soft text-brass',
   ink: 'bg-ink text-paper',
-  light: 'bg-white/90 text-ink backdrop-blur',
+  light: 'bg-elevated/90 text-ink backdrop-blur',
   success: 'bg-success/10 text-success',
 }
 

@@ -55,7 +55,7 @@ function Gallery({ listing, onOpen }: { listing: Listing; onOpen: (i: number) =>
       <button
         type="button"
         onClick={() => onOpen(0)}
-        className="absolute right-3 bottom-3 inline-flex h-10 items-center gap-2 rounded-full bg-paper/95 px-4 text-[13px] font-medium text-ink shadow-[var(--shadow-card)] backdrop-blur transition-colors hover:bg-white"
+        className="absolute right-3 bottom-3 inline-flex h-10 items-center gap-2 rounded-full bg-paper/95 px-4 text-[13px] font-medium text-ink shadow-[var(--shadow-card)] backdrop-blur transition-colors hover:bg-elevated"
       >
         <Images className="size-4" strokeWidth={1.6} aria-hidden />
         View all {listing.photos.length} photos

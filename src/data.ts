@@ -3,12 +3,12 @@
 // and every page picks it up.
 
 export const SITE = {
-  name: 'Mara Lindqvist',
+  name: 'Hesam Edrisi',
   role: 'Estate Agent',
   tagline: 'Independent estate agent for considered homes by the harbour, the old town and the river.',
   phone: '01632 960 418',
   phoneHref: 'tel:+441632960418',
-  email: 'hello@maralindqvist.co.uk',
+  email: 'hello@hesamedrisi.co.uk',
   office: ['3 Ropewalk Yard', 'Harbourside', 'Kingsport KP1 4QE'],
   hours: [
     ['Monday – Friday', '9:00 – 18:00'],
@@ -33,15 +33,15 @@ export const NAV_RIGHT = { label: 'Contact', to: '/contact' }
 // Photography. The illustrated interiors (SVG) and the repo photos are
 // placeholders: replace `src` with real photos of each home.
 export const PHOTOS = {
-  dining: { src: '/images/interior-dining.svg', alt: 'Open-plan dining room with a glass table, boucle chairs and a crystal chandelier' },
-  diningWarm: { src: '/images/interior-dining-warm.svg', alt: 'Dining room in warm afternoon light' },
-  living: { src: '/images/interior-living.svg', alt: 'Bright living room with a long cream sofa and oak floor' },
-  livingDusk: { src: '/images/interior-living-dusk.svg', alt: 'Living room at dusk with lamps lit' },
-  kitchen: { src: '/images/interior-kitchen.svg', alt: 'Kitchen with an ink-blue island and three pendant lights' },
-  bedroom: { src: '/images/interior-bedroom.svg', alt: 'Calm main bedroom with a low oak bed and paired lamps' },
-  townhouse: { src: '/images/exterior-townhouse.svg', alt: 'Red-brick Georgian townhouse with a navy front door' },
-  villa: { src: '/images/exterior-villa.svg', alt: 'Painted detached house set behind a lawn' },
-  facadeDusk: { src: '/images/exterior-dusk.svg', alt: 'Brick house front in evening light' },
+  dining: { src: '/images/interior-dining.jpg', alt: 'Open-plan dining room with a glass table, boucle chairs and a crystal chandelier' },
+  diningWarm: { src: '/images/interior-dining-warm.jpg', alt: 'Dining room in warm afternoon light' },
+  living: { src: '/images/interior-living.jpg', alt: 'Bright living room with a long cream sofa and oak floor' },
+  livingDusk: { src: '/images/interior-living-dusk.jpg', alt: 'Living room at dusk with lamps lit' },
+  kitchen: { src: '/images/interior-kitchen.jpg', alt: 'Kitchen with an ink-blue island and three pendant lights' },
+  bedroom: { src: '/images/interior-bedroom.jpg', alt: 'Calm main bedroom with a low oak bed and paired lamps' },
+  townhouse: { src: '/images/exterior-townhouse.jpg', alt: 'Red-brick Georgian townhouse with a navy front door' },
+  villa: { src: '/images/exterior-villa.jpg', alt: 'Painted detached house set behind a lawn' },
+  facadeDusk: { src: '/images/exterior-dusk.jpg', alt: 'Brick house front in evening light' },
   hall: { src: '/images/halcyon.jpg', alt: 'Curved limestone reception with soft daylight' },
   nook: { src: '/images/lookbook.jpg', alt: 'Reading corner with an oak bench, linen throw and lamp' },
   table: { src: '/images/hero.jpg', alt: 'Stoneware jug and cups on a linen-covered table' },
@@ -51,7 +51,7 @@ export const PHOTOS = {
   candle: { src: '/images/candle.jpg', alt: 'Amber glass candle' },
   carafe: { src: '/images/carafe.jpg', alt: 'Cream ceramic carafe' },
   mugs: { src: '/images/mugs.jpg', alt: 'Two speckled stoneware mugs' },
-  portrait: { src: '/images/portrait.jpg', alt: 'Mara Lindqvist in the office at Ropewalk Yard' },
+  portrait: { src: '/images/portrait.jpg', alt: 'Hesam Edrisi in the office at Ropewalk Yard' },
 } as const
 export type PhotoKey = keyof typeof PHOTOS
 
@@ -387,7 +387,7 @@ export const BIO = {
     'I grew up above my parents’ chandlery on Quay Street and came back in 2014 after eight years with a London agency. I opened the office at Ropewalk Yard because I wanted to sell fewer homes, better: one agent from the first visit to the day the keys change hands.',
     'Every home I take on is photographed properly, measured properly and described the way you would describe it to a friend. I accompany every viewing myself and I will tell you honestly what I think it is worth, even when that is less than you hoped.',
   ],
-  signature: 'Mara',
+  signature: 'Hesam',
 }
 
 export const STATS = [
@@ -405,8 +405,8 @@ export const PRINCIPLES = [
 
 export type Testimonial = { quote: string; name: string; detail: string }
 export const TESTIMONIALS: Testimonial[] = [
-  { quote: 'Mara priced our house exactly where it sold and talked us out of a mistake on the second offer. Calm, straight, and always at the end of the phone.', name: 'Helen & Tom Ashby', detail: 'Sold in Old Town, 2026' },
-  { quote: 'We were buying from abroad. Mara walked us round on video, measured the alcoves for our dresser and went back twice for the survey.', name: 'Sanne de Vries', detail: 'Bought in Harbourside, 2025' },
+  { quote: 'Hesam priced our house exactly where it sold and talked us out of a mistake on the second offer. Calm, straight, and always at the end of the phone.', name: 'Helen & Tom Ashby', detail: 'Sold in Old Town, 2026' },
+  { quote: 'We were buying from abroad. Hesam walked us round on video, measured the alcoves for our dresser and went back twice for the survey.', name: 'Sanne de Vries', detail: 'Bought in Harbourside, 2025' },
   { quote: 'The photographs and the floor plan were better than anything else on the market. We had nine viewings in the first weekend.', name: 'Rob Calder', detail: 'Sold in Westcliff, 2026' },
   { quote: 'She held a chain of three together through a difficult survey. I would not use anyone else.', name: 'Priya Nair', detail: 'Sold in Riverside, 2025' },
 ]

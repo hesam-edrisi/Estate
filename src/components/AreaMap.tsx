@@ -25,7 +25,7 @@ const AREA_LABELS: Record<Area, { x: number; y: number }> = {
 /** Illustrated town map: paper, sea, river, park, roads and area names. */
 function MapArt() {
   return (
-    <svg viewBox="0 0 1000 700" className="absolute inset-0 size-full" aria-hidden>
+    <svg viewBox="0 0 1000 700" className="map-art absolute inset-0 size-full" aria-hidden>
       <defs>
         <filter id="map-paper">
           <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch" />
@@ -157,7 +157,7 @@ export function AreaMap({ listings }: { listings: Listing[] }) {
                   'before:absolute before:-inset-x-1 before:-inset-y-2.5 after:absolute after:top-full after:left-1/2 after:-ml-1 after:border-4 after:border-transparent',
                   on
                     ? 'z-20 -translate-y-[calc(100%+4px)] scale-110 bg-ink text-paper after:border-t-ink'
-                    : 'z-10 bg-surface text-ink after:border-t-surface hover:bg-white',
+                    : 'z-10 bg-surface text-ink after:border-t-surface hover:bg-elevated',
                 )}
                 style={{ left: `${l.map.x}%`, top: `${l.map.y}%` }}
               >

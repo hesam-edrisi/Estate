@@ -1,6 +1,6 @@
 # Estate agent
 
-A site for an independent estate agent, "Mara Lindqvist". The home page opens
+A site for an independent estate agent, "Hesam Edrisi". The home page opens
 on a full-screen hero: a slow Ken Burns crossfade between interior photos, a
 large serif name and a featured-home bar. Behind it is a complete site:
 

@@ -64,7 +64,7 @@ function contrast(a: string, b: string) {
 }
 
 const DISPLAY_SIZES = [
-  { label: 'Hero name', size: 'clamp(3.4rem, 1.6rem + 5.6vw, 6.3rem)', cls: 'text-[clamp(2.6rem,1.6rem+4vw,6.3rem)] font-semibold tracking-[0.04em] uppercase', sample: 'Mara' },
+  { label: 'Hero name', size: 'clamp(3.4rem, 1.6rem + 5.6vw, 6.3rem)', cls: 'text-[clamp(2.6rem,1.6rem+4vw,6.3rem)] font-semibold tracking-[0.04em] uppercase', sample: 'Hesam' },
   { label: 'Page title', size: '4.5rem / 72px', cls: 'text-[2.75rem] sm:text-6xl md:text-[4.5rem]', sample: 'Homes for sale' },
   { label: 'Section title', size: '3.5rem / 56px', cls: 'text-[2.5rem] sm:text-5xl md:text-[3.5rem]', sample: 'Newly listed' },
   { label: 'Statement', size: '2.5rem / 40px', cls: 'text-[2rem] sm:text-[2.5rem]', sample: 'One agent, start to finish.' },
@@ -180,7 +180,7 @@ function ReplayButton({ onClick, label }: { onClick: () => void; label: string }
 
 function ColourSection() {
   return (
-    <Section id="colour" eyebrow="Tokens" title="Colour" intro="Warm paper, ink and one brass accent. The site is light only; there is no dark theme toggle. Dark bands (footer, testimonial, hero) use ink and white text and carry the on-dark class so focus rings turn white. Ratios are WCAG contrast against paper and ink; 4.5 or more passes AA for body text.">
+    <Section id="colour" eyebrow="Tokens" title="Colour" intro="Warm paper, ink and one brass accent, in light and dark. The header switch sets the dark class on the html element, which swaps the colour token values below; dark bands (footer, testimonial, hero, menu) use ink and white text and carry the on-dark class so they stay dark and focus rings turn white. Ratios are WCAG contrast against paper and ink for the light palette; 4.5 or more passes AA for body text.">
       <ul className="grid grid-cols-1 gap-px overflow-hidden rounded-[var(--radius-sm)] border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
         {COLORS.map((c) => {
           const onPaper = contrast(c.hex, '#f5f1eb')
@@ -372,7 +372,7 @@ function MotionSection() {
         </Specimen>
         <Specimen name="Hero text reveal" note="Each line slides up from a mask, 0.14s apart, then the role widens its tracking." dark>
           <div className="flex aspect-[16/10] flex-col items-center justify-center text-center" key={hero}>
-            {['MARA', 'LINDQVIST'].map((w, i) => (
+            {['HESAM', 'EDRISI'].map((w, i) => (
               <span key={w} className="block overflow-hidden pb-[0.06em]">
                 <motion.span
                   className="block font-serif text-[clamp(2rem,1.2rem+3vw,3.5rem)] leading-[0.97] font-semibold tracking-[0.04em]"
@@ -410,11 +410,11 @@ function MotionSection() {
 const VARIANTS: ButtonVariant[] = ['solid', 'outline', 'ghost', 'light', 'outline-light']
 const SIZES: ButtonSize[] = ['sm', 'md', 'lg']
 const FORCED: Record<ButtonVariant, { hover: string; active: string }> = {
-  solid: { hover: 'bg-ink-2', active: 'translate-y-px bg-black' },
-  outline: { hover: 'bg-ink !text-paper', active: 'translate-y-px bg-black !text-paper' },
+  solid: { hover: 'bg-ink-2', active: 'translate-y-px bg-ink-active' },
+  outline: { hover: 'bg-ink !text-paper', active: 'translate-y-px bg-ink-active !text-paper' },
   ghost: { hover: 'bg-sand', active: 'translate-y-px bg-line' },
-  light: { hover: 'bg-white', active: 'translate-y-px bg-white' },
-  'outline-light': { hover: 'bg-white !text-ink', active: 'translate-y-px bg-white/90 !text-ink' },
+  light: { hover: 'bg-elevated', active: 'translate-y-px bg-elevated' },
+  'outline-light': { hover: 'bg-elevated !text-ink', active: 'translate-y-px bg-elevated/90 !text-ink' },
 }
 
 function ButtonsSection() {
@@ -781,7 +781,7 @@ function HeadingsSection() {
       <div className="grid gap-8 md:grid-cols-2">
         <Specimen name="<ArrowLink to tone='ink' rule />" note="Secondary navigation. The arrow nudges on hover.">
           <div className="flex flex-wrap gap-8">
-            <ArrowLink to="/about">About Mara</ArrowLink>
+            <ArrowLink to="/about">About Hesam</ArrowLink>
             <ArrowLink to="/sold" rule={false}>
               Without rule
             </ArrowLink>

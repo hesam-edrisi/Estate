@@ -1,11 +1,17 @@
-const gbp = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP', maximumFractionDigits: 0 })
+const tomanNumber = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 2 })
 
-export const formatPrice = (n: number) => gbp.format(n)
+/**
+ * Prices in data are in millions of toman. Show them in billions of toman,
+ * or in millions when the amount is under one billion (e.g. price per sq ft).
+ */
+export function formatPrice(n: number) {
+  if (n >= 1000) return `${tomanNumber.format(n / 1000)} billion toman`
+  return `${tomanNumber.format(n)} million toman`
+}
 
-/** £640k / £1.15m, for map pins and filter labels. */
+/** 640 bn toman / 1,150 bn toman, for map pins and filter labels. */
 export function formatPriceShort(n: number) {
-  if (n >= 1_000_000) return `£${(n / 1_000_000).toFixed(n % 1_000_000 === 0 ? 0 : 2).replace(/0$/, '')}m`
-  return `£${Math.round(n / 1000)}k`
+  return `${tomanNumber.format(n / 1000)} bn toman`
 }
 
 export const formatNumber = (n: number) => new Intl.NumberFormat('en-GB').format(n)

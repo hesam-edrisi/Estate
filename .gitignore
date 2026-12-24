@@ -6,3 +6,10 @@ dist
 !.dev.vars.example
 .DS_Store
 *.log
+.env
+.env.*
+!.env.example
+.weglot-sandbox/
+public/translations/
+src/weglot/metadata-*
+src/weglot/*.log

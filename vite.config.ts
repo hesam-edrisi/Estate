@@ -1,9 +1,18 @@
 import { cloudflare } from '@cloudflare/vite-plugin'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
+import { weglotPlugin } from '@weglot/translate-react/vite'
+import { defineConfig, loadEnv } from 'vite'
 
-export default defineConfig({
-  plugins: [react(), tailwindcss(), cloudflare()],
-  server: { port: 5179, strictPort: false },
+export default defineConfig(({ mode }) => {
+  const { WEGLOT_API_KEY } = loadEnv(mode, '.', '')
+  return {
+    plugins: [
+      ...(WEGLOT_API_KEY && mode !== 'test' ? [weglotPlugin({ apiKey: WEGLOT_API_KEY, sourceRoot: 'src' })] : []),
+      react(),
+      tailwindcss(),
+      cloudflare(),
+    ],
+    server: { port: 5179, strictPort: false },
+  }
 })

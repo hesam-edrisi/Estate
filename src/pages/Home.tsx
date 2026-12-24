@@ -37,7 +37,7 @@ export function Home() {
         <Reveal className="md:col-span-8" delay={0.08}>
           <p className="font-display text-[2rem] leading-[1.15] text-balance sm:text-[2.6rem]">{BIO.heading} One agent, from the first visit to the day the keys change hands.</p>
           <div className="mt-10 flex flex-wrap gap-x-8 gap-y-4">
-            <ArrowLink to="/about">About Mara</ArrowLink>
+            <ArrowLink to="/about">About Hesam</ArrowLink>
             <ArrowLink to="/valuation">Book a valuation</ArrowLink>
           </div>
         </Reveal>
@@ -139,7 +139,7 @@ export function Home() {
               Book a valuation
             </ButtonLink>
             <ButtonLink to="/contact" variant="outline-light" size="lg">
-              Talk to Mara
+              Talk to Hesam
             </ButtonLink>
           </div>
         </div>

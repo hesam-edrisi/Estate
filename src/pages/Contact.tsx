@@ -9,7 +9,7 @@ import { useDocumentTitle } from '../lib/useDocumentTitle'
 
 function OfficeMap() {
   return (
-    <svg viewBox="0 0 400 220" role="img" aria-label="Map of Ropewalk Yard, between Quay Street and the harbour" className="h-auto w-full rounded-[var(--radius-sm)]">
+    <svg viewBox="0 0 400 220" role="img" aria-label="Map of Ropewalk Yard, between Quay Street and the harbour" className="map-art h-auto w-full rounded-[var(--radius-sm)]">
       <rect width="400" height="220" fill="#ebe4d9" />
       <path d="M0 165 C 90 150 160 190 260 170 S 380 150 400 158 L 400 220 L 0 220 Z" fill="#c9d6dc" />
       <path d="M0 175 C 90 160 160 200 260 180 S 380 160 400 168" fill="none" stroke="#b3c4cc" strokeWidth="2" />
