@@ -53,19 +53,19 @@ export function Contact() {
             </h2>
             <OfficeMap />
             <ul className="mt-6 space-y-3 text-[15px]">
-              <li className="flex gap-3">
+              <li className="flex items-start gap-3">
                 <MapPin className="mt-1 size-4 shrink-0 text-brass" strokeWidth={1.6} aria-hidden />
                 <address className="not-italic">{SITE.office.join(', ')}</address>
               </li>
-              <li className="flex gap-3">
+              <li className="flex items-start gap-3">
                 <Phone className="mt-1 size-4 shrink-0 text-brass" strokeWidth={1.6} aria-hidden />
-                <a href={SITE.phoneHref} className="link-underline inline-block py-2">
+                <a href={SITE.phoneHref} className="link-underline">
                   <span dir="ltr">{SITE.phone}</span>
                 </a>
               </li>
-              <li className="flex gap-3">
+              <li className="flex items-start gap-3">
                 <Mail className="mt-1 size-4 shrink-0 text-brass" strokeWidth={1.6} aria-hidden />
-                <a href={`mailto:${SITE.email}`} className="link-underline inline-block py-2 break-all">
+                <a href={`mailto:${SITE.email}`} className="link-underline break-all">
                   {SITE.email}
                 </a>
               </li>
