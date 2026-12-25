@@ -68,7 +68,7 @@ export function Footer() {
             <address className="text-[15px] leading-relaxed text-paper/70 not-italic">
               {SITE.office.join(', ')} ·{' '}
               <a href={SITE.phoneHref} className="link-underline text-paper/90">
-                {SITE.phone}
+                <span dir="ltr">{SITE.phone}</span>
               </a>{' '}
               ·{' '}
               <a href={`mailto:${SITE.email}`} className="link-underline text-paper/90">

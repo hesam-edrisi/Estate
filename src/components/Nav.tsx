@@ -148,7 +148,7 @@ export function Nav() {
 
             <div className="mt-auto shrink-0 border-t border-white/10 pt-5">
               <p className="text-sm text-paper/70">
-                {SITE.phone} · {SITE.email}
+                <span dir="ltr">{SITE.phone}</span> · {SITE.email}
               </p>
               <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
                 <ThemeToggle withLabel className="text-paper" />

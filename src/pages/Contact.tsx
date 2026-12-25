@@ -60,7 +60,7 @@ export function Contact() {
               <li className="flex gap-3">
                 <Phone className="mt-1 size-4 shrink-0 text-brass" strokeWidth={1.6} aria-hidden />
                 <a href={SITE.phoneHref} className="link-underline inline-block py-2">
-                  {SITE.phone}
+                  <span dir="ltr">{SITE.phone}</span>
                 </a>
               </li>
               <li className="flex gap-3">

@@ -270,7 +270,9 @@ export function Valuation() {
             </span>
             <span>
               <span className="block text-[13px] text-muted">Prefer to talk?</span>
-              <span className="link-underline font-medium">{SITE.phone}</span>
+              <span className="link-underline font-medium">
+                <span dir="ltr">{SITE.phone}</span>
+              </span>
             </span>
           </a>
         </div>

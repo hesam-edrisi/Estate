@@ -199,7 +199,7 @@ export const FA_UI1: Record<string, string> = {
   'next step': 'گام بعدی',
   'loading listing': 'در حال بارگذاری آگهی',
   'instagram': 'اینستاگرام',
-  '0935 802 3011': '۰۹۳۵ ۸۰۲ ۳۰۱۱',
+  '+989358023011': '+989358023011',
   'whatsapp': 'واتس‌اپ',
   'telegram': 'تلگرام',
 }

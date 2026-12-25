@@ -181,7 +181,7 @@ export function ListingPage() {
             <ViewingForm listing={listing} />
             <a href={SITE.phoneHref} className={cx('mt-5 flex min-h-10 items-center justify-center gap-2 text-[14px] text-muted hover:text-ink')}>
               <Phone className="size-4" strokeWidth={1.6} aria-hidden />
-              Or call {SITE.phone}
+              Or call <span dir="ltr">{SITE.phone}</span>
             </a>
           </div>
         </aside>

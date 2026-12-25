@@ -6,7 +6,7 @@ export const SITE = {
   name: 'Hesam Edrisi',
   role: 'Estate Agent',
   tagline: 'Independent estate agent for considered homes in Talesh; by the forest, the old bazaar and the shore.',
-  phone: '0935 802 3011',
+  phone: '+989358023011',
   phoneHref: 'tel:+989358023011',
   email: 'hesamedrisi1995@gmail.com',
   office: ['Talesh, Gilan', 'Tularud', 'Navab Safavi Street'],
