@@ -13,6 +13,8 @@ export default defineConfig(({ mode }) => {
       tailwindcss(),
       cloudflare(),
     ],
+    // Set VITE_BASE (e.g. /Estate/) for hosting under a sub-path such as GitHub Pages.
+    base: process.env.VITE_BASE || '/',
     server: { port: 5179, strictPort: false },
   }
 })

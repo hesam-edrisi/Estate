@@ -358,7 +358,7 @@ function MotionSection() {
           <div className="relative aspect-[16/10] overflow-hidden rounded-[var(--radius-xs)] bg-sand">
             <motion.img
               key={kb}
-              src="/images/halcyon.jpg"
+              src={`${import.meta.env.BASE_URL}images/halcyon.jpg`}
               alt="Ken Burns demo: limestone reception"
               className="absolute inset-0 size-full object-cover"
               initial={{ scale: 1.04, x: '0%', y: '0%' }}
