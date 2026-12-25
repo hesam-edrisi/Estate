@@ -31,7 +31,8 @@ jobs:
       - run: cp dist/client/index.html dist/client/404.html
       - uses: actions/configure-pages@v5
         with:
-          enable: true
+          # The valid input name is "enablement" (not "enable").
+          enablement: true
           token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-pages-artifact@v3
         with:
