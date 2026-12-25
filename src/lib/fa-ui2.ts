@@ -64,7 +64,7 @@ export const FA_UI2: Record<string, string> = {
   'comparison table, scrolls sideways': 'جدول مقایسه، به پهلو اسکرول می‌شود',
   'detail': 'جزئیات',
   'price': 'قیمت',
-  'price per sq ft': 'قیمت هر فوت مربع',
+  'price per m²': 'قیمت هر متر مربع',
   'est. monthly repayment': 'قسط ماهانه تخمینی',
   'highlights': 'ویژگی‌های برجسته',
   'best': 'بهترین',
@@ -72,20 +72,20 @@ export const FA_UI2: Record<string, string> = {
   'add': 'افزودن',
 
   // Contact
-  'come and see me at ropewalk yard.': 'بیایید در راپواک یارد دیدنم کنید.',
+  'come and see me on navab safavi street.': 'بیایید در خیابان نواب صفوی دیدنم کنید.',
   'ask about a home, book a viewing or a valuation, or just say hello. i reply to every message within one working day.':
     'درباره خانه‌ای بپرسید، بازدید یا ارزیابی رزرو کنید، یا فقط سلام کنید. به هر پیام ظرف یک روز کاری پاسخ می‌دهم.',
   'send a message': 'ارسال پیام',
   'the office': 'دفتر',
   'opening hours': 'ساعت کاری',
-  'map of ropewalk yard, between quay street and the harbour':
-    'نقشه راپواک یارد، بین خیابان کوِی و بندر',
-  'quay street': 'خیابان کوِی',
-  'harbour': 'بندر',
-  'ropewalk': 'راپواک',
-  'monday – friday': 'دوشنبه تا جمعه',
-  'saturday': 'شنبه',
-  'sunday': 'یکشنبه',
+  'map of the office on navab safavi street, tularud, talesh':
+    'نقشه دفتر در خیابان نواب صفوی، طولارود، تالش',
+  'navab safavi street': 'خیابان نواب صفوی',
+  'kargan rud': 'کرگان‌رود',
+  'saturday – wednesday': 'شنبه تا چهارشنبه',
+  'thursday': 'پنجشنبه',
+  'friday': 'جمعه',
+  'closed': 'تعطیل',
   'viewings by appointment': 'بازدید با تعیین وقت قبلی',
 
   // Contact form
@@ -105,7 +105,7 @@ export const FA_UI2: Record<string, string> = {
   // Viewing form / field
   'full name': 'نام کامل',
   'preferred date': 'تاریخ مورد نظر',
-  'monday to saturday.': 'دوشنبه تا شنبه.',
+  'saturday to thursday. friday by appointment.': 'شنبه تا پنجشنبه. جمعه با وقت قبلی.',
   'time of day': 'زمان روز',
   'morning': 'صبح',
   'lunchtime': 'ظهر',
@@ -140,8 +140,8 @@ export const FA_UI2: Record<string, string> = {
   'total interest': 'مجموع سود',
   'stamp duty': 'مالیات نقل و انتقال',
   'first-time buyer': 'خریدار خانه اول',
-  'a guide only, on a capital-and-interest basis with england stamp duty rates. your lender and solicitor will confirm the figures.':
-    'فقط یک راهنمای تقریبی، بر پایه بازپرداخت اصل و سود با نرخ‌های مالیات نقل و انتقال انگلستان. اعداد نهایی را وام‌دهنده و وکیل شما تأیید می‌کنند.',
+  'a guide only, on a capital-and-interest basis with iranian transfer tax rates. your bank and the registry office will confirm the figures.':
+    'فقط یک راهنمای تقریبی، بر پایه بازپرداخت اصل و سود با نرخ‌های مالیات نقل و انتقال ایران. اعداد نهایی را بانک و اداره ثبت شما تأیید می‌کنند.',
 
   // Floor plan
   'living / dining': 'نشیمن / ناهارخوری',
@@ -174,8 +174,9 @@ export const FA_UI2: Record<string, string> = {
   'not to scale. for illustration only.': 'به مقیاس نیست. فقط برای تصویرسازی.',
   'floor': 'طبقه',
   'approx.': 'حدود',
-  'the sound': 'تنگه',
-  'river kings': 'رود کینگز',
+  'caspian sea': 'دریای خزر',
+  '500 m': '۵۰۰ متر',
+  'n': 'ش',
   'view home': 'مشاهده خانه',
   'close preview': 'بستن پیش‌نمایش',
   'previous photo': 'عکس قبلی',
@@ -209,7 +210,7 @@ export const FA_UI2: Record<string, string> = {
   'the valuation is for': 'ارزیابی برای',
   'when are you thinking of moving?': 'چه زمانی قصد جابه‌جایی دارید؟',
   'best time to call': 'بهترین زمان تماس',
-  'e.g. 14 quay street': 'مثلاً خیابان کوِی ۱۴',
+  'e.g. no. 14, golshan street': 'مثلاً خیابان گلشن، پلاک ۱۴',
   'e.g. weekday mornings': 'مثلاً صبح‌های وسط هفته',
   'studio': 'استودیو',
   'back': 'بازگشت',
@@ -230,9 +231,9 @@ export const FA_UI2: Record<string, string> = {
   'within 3 months': 'ظرف ۳ ماه',
   '3 – 6 months': '۳ تا ۶ ماه',
   'just curious': 'فقط کنجکاوم',
-  'letting': 'اجاره دادن',
-  'remortgaging': 'تغییر وام مسکن',
-  'probate': 'امور انحصار وراثت',
+  'renting out': 'اجاره دادن',
+  'raising finance': 'تأمین مالی',
+  'inheritance': 'امور انحصار وراثت',
 
   // Validation messages
   'enter your full name.': 'نام کامل خود را وارد کنید.',
@@ -243,13 +244,13 @@ export const FA_UI2: Record<string, string> = {
   'enter a phone number so i can confirm the time.': 'شماره تلفنی وارد کنید تا زمان را تأیید کنم.',
   'choose a date.': 'تاریخی انتخاب کنید.',
   'choose a date from today onwards.': 'تاریخی از امروز به بعد انتخاب کنید.',
-  'sunday viewings are by appointment; call the office.': 'بازدید یکشنبه با وقت قبلی است؛ به دفتر زنگ بزنید.',
+  'friday viewings are by appointment; call the office.': 'بازدید جمعه با وقت قبلی است؛ به دفتر زنگ بزنید.',
   'choose a time of day.': 'زمانی از روز را انتخاب کنید.',
   'keep your message under 1,000 characters.': 'پیام باید کمتر از ۱٬۰۰۰ نویسه باشد.',
   'tell me a little more (at least 10 characters).': 'کمی بیشتر توضیح دهید (حداقل ۱۰ نویسه).',
   'keep your message under 2,000 characters.': 'پیام باید کمتر از ۲٬۰۰۰ نویسه باشد.',
   'enter the first line of the address.': 'خط اول نشانی را وارد کنید.',
-  'enter a valid uk postcode, e.g. kp1 2hd.': 'یک کد پستی معتبر بریتانیا وارد کنید، مثلاً KP1 2HD.',
+  'enter a valid iranian postcode, e.g. 43741-12345.': 'یک کد پستی ۱۰ رقمی معتبر وارد کنید، مثلاً ۴۳۷۴۱-۱۲۳۴۵.',
   'choose a property type.': 'نوع ملک را انتخاب کنید.',
   'choose the number of bedrooms.': 'تعداد اتاق خواب را انتخاب کنید.',
   'choose what the valuation is for.': 'هدف از ارزیابی را انتخاب کنید.',

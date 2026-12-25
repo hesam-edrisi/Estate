@@ -183,10 +183,10 @@ export function Valuation() {
                   {step === 0 && (
                     <div className="grid gap-5 sm:grid-cols-3">
                       <Field label="First line of the address" error={errors.address} className="sm:col-span-2">
-                        {(p) => <Input {...p} autoComplete="address-line1" value={values.address} onChange={(e) => set('address', e.target.value)} placeholder="e.g. 14 Quay Street" />}
+                        {(p) => <Input {...p} autoComplete="address-line1" value={values.address} onChange={(e) => set('address', e.target.value)} placeholder="e.g. No. 14, Golshan Street" />}
                       </Field>
                       <Field label="Postcode" error={errors.postcode}>
-                        {(p) => <Input {...p} autoComplete="postal-code" value={values.postcode} onChange={(e) => set('postcode', e.target.value)} placeholder="KP1 2HD" className="uppercase" />}
+                        {(p) => <Input {...p} autoComplete="postal-code" value={values.postcode} onChange={(e) => set('postcode', e.target.value)} placeholder="43741-12345" />}
                       </Field>
                     </div>
                   )}

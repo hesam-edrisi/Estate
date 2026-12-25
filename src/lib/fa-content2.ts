@@ -21,9 +21,9 @@ export const FA_CONTENT2: Record<string, string> = {
     'بقیه‌اش با ما. هر اتاق را در ساعتی از روز که بهترین جلوه را دارد عکاسی می‌کنیم، که گاهی یعنی دو بار برگشتن.',
 
   // Post 2
-  'the kingsport market this autumn': 'بازار کینگزپورت در پاییز امسال',
-  'prices held, stock rose and the best-presented homes still went in a fortnight. what the numbers say, area by area.':
-    'قیمت‌ها ثابت ماند، موجودی بیشتر شد و خانه‌های خوش‌عرضه هنوز در دو هفته فروش رفتند. اعداد در هر منطقه چه می‌گویند.',
+  'the talesh housing market this autumn': 'بازار مسکن تالش در پاییز امسال',
+  'prices held, more homes came to market and the best-selling homes still found buyers within a fortnight. what the numbers say in each neighbourhood.':
+    'قیمت‌ها ثابت ماند، تعداد فایل‌ها بیشتر شد و خانه‌های خوش‌فروش هنوز ظرف دو هفته مشتری پیدا کردند. اعداد هر محله چه می‌گویند.',
   'across the town, the average achieved price in september and october was 1.4% above the same months last year, while the number of homes for sale rose by about a fifth.':
     'در سراسر شهر، میانگین قیمت فروش در سپتامبر و اکتبر ۱٫۴٪ بیشتر از همین ماه‌ها در سال قبل بود، در حالی که تعداد خانه‌های فروشی حدود یک‌پنجم افزایش یافت.',
   'still the quickest area to sell in: our median here was eleven days. houses with outside space outperformed apartments.':
@@ -34,28 +34,28 @@ export const FA_CONTENT2: Record<string, string> = {
     'دو هفته اول زمانی است که خانه بیشترین توجه ممکن را می‌گیرد. قیمت‌گذاری برای همین دوره بیش از همیشه مهم است.',
 
   // Post 3
-  'buying your first home in the old town': 'خرید اولین خانه در بافت قدیمی',
-  'listed buildings, flying freeholds and damp surveys: a plain-english guide to the questions worth asking.':
-    'ساختمان‌های ثبت‌شده، مالکیت‌های معلق و ارزیابی رطوبت: راهنمای ساده درباره سوال‌هایی که ارزش پرسیدن دارند.',
-  'the old town has some of the most characterful small homes on the coast, and some of the most complicated. most of the surprises come from three places.':
-    'بافت قدیمی برخی از بامحبت‌ترین خانه‌های کوچک ساحل را دارد، و برخی از پیچیده‌ترین‌ها را. بیشتر غافلگیری‌ها از سه جا می‌آید.',
-  'listed status: ask what consents exist for past alterations.':
-    'وضعیت ثبت: بپرسید برای تغییرات گذشته چه مجوزهایی وجود دارد.',
-  'flying freeholds: common in the lanes and fine with the right indemnity.':
-    'مالکیت‌های معلق: در کوچه‌ها رایج است و با ضمانت مناسب مشکلی ندارد.',
-  'damp: old walls breathe; a building survey beats a basic report.':
-    'رطوبت: دیوارهای قدیمی نفس می‌کشند؛ ارزیابی ساختمان بهتر از گزارش ساده است.',
-  'none of these should put you off. they should shape your survey and your conversation with your solicitor.':
-    'هیچ‌کدام نباید دلسردتان کند. این‌ها باید شکل‌دهنده ارزیابی شما و گفتگو با وکیلتان باشند.',
+  'buying your first home in the old bazaar': 'خرید اولین خانه در بازار قدیم',
+  'old deeds, shared courtyards and damp: a plain guide to the questions worth asking.':
+    'سندهای قدیمی، حیاط‌های مشترک و رطوبت: راهنمای ساده درباره سوال‌هایی که ارزش پرسیدن دارند.',
+  'the old bazaar has some of the most characterful small homes in town, and some of the most complicated. most of the surprises come from three places.':
+    'بازار قدیم برخی از باصفاترین خانه‌های کوچک شهر را دارد، و برخی از پیچیده‌ترین‌ها را. بیشتر غافلگیری‌ها از سه جا می‌آید.',
+  'deed type: ask whether the title is single-page or an old booklet deed.':
+    'نوع سند: بپرسید سند تک‌برگ است یا سند منگنه‌ای قدیمی.',
+  'shared courtyards: common in the lanes and fine with clear written rights.':
+    'حیاط‌های مشترک: در کوچه‌ها رایج است و با حقوق مکتوب روشن مشکلی ندارد.',
+  'damp: old walls breathe; a proper inspection beats a quick look.':
+    'رطوبت: دیوارهای قدیمی نفس می‌کشند؛ بازرسی درست بهتر از یک نگاه سریع است.',
+  'none of these should put you off. they should shape your inspection and your conversation with your lawyer.':
+    'هیچ‌کدام نباید دلسردتان کند. این‌ها باید شکل‌دهنده بازرسی شما و گفتگو با وکیلتان باشند.',
 
   // Post 4
   'a walk along the river path': 'پیاده‌روی در مسیر رودخانه',
-  'from the mill race to the harbour in forty minutes, with the best coffee, bakery and bench on the way.':
-    'از آبراهه آسیاب تا بندر در چهل دقیقه، با بهترین قهوه، نانوایی و نیمکت در طول راه.',
-  'if you are thinking of moving to riverside, walk this path first, ideally on a saturday morning.':
+  'from the old rice mill to the caspian shore in forty minutes, with the best coffee, bakery and bench on the way.':
+    'از شالی‌کوبی قدیمی تا ساحل خزر در چهل دقیقه، با بهترین قهوه، نانوایی و نیمکت در طول راه.',
+  'if you are thinking of moving to riverbank, walk this path first, ideally on a saturday morning.':
     'اگر به جابه‌جایی به کنار رودخانه فکر می‌کنید، اول این مسیر را پیاده بروید، ترجیحاً صبح شنبه.',
-  'start at the mill race and follow the water past the allotments and the rowing club. stop at weir café for a flat white, then pick up a loaf at ferry bakery before you reach the harbour wall.':
-    'از آبراهه آسیاب شروع کنید و آب را از کنار باغچه‌های محلی و باشگاه قایقرانی دنبال کنید. در کافه ویر برای یک فلت وایت توقف کنید، سپس پیش از رسیدن به دیوار بندر یک قرص نان از نانوایی فری بردارید.',
+  'start at the old rice mill and follow the water past the tea gardens and the riverside park. stop at rud café for a tea, then pick up a loaf at sahel bakery before you reach the seafront.':
+    'از شالی‌کوبی قدیمی شروع کنید و آب را از کنار باغ‌های چای و پارک کنار رودخانه دنبال کنید. در کافه رود برای یک چای توقف کنید، سپس پیش از رسیدن به ساحل یک قرص نان از نانوایی ساحل بردارید.',
 
   // Valuation copy
   'what is your home worth?': 'خانه شما چه ارزشی دارد؟',

@@ -15,11 +15,11 @@ import { statusTone } from './ListingCard'
 
 // Label positions on the illustrated map, in viewBox units (1000 × 700).
 const AREA_LABELS: Record<Area, { x: number; y: number }> = {
-  Parkhill: { x: 190, y: 120 },
-  'Old Town': { x: 445, y: 365 },
-  Harbourside: { x: 690, y: 330 },
-  Riverside: { x: 300, y: 650 },
-  Westcliff: { x: 95, y: 470 },
+  'Shahr Park': { x: 190, y: 120 },
+  'Old Bazaar': { x: 445, y: 365 },
+  Tularud: { x: 690, y: 330 },
+  Riverbank: { x: 300, y: 650 },
+  Kuhsar: { x: 95, y: 470 },
 }
 
 /** Illustrated town map: paper, sea, river, park, roads and area names. */
@@ -40,11 +40,11 @@ function MapArt() {
         </pattern>
       </defs>
       <rect width="1000" height="700" fill="#efe9de" />
-      {/* Sea and harbour */}
+      {/* Caspian Sea */}
       <path d="M880 0 L1000 0 L1000 700 L840 700 Q 860 620 905 560 Q 940 500 900 430 Q 860 380 890 300 Q 930 200 880 120 Q 860 60 880 0 Z" fill="#c9d6dc" />
       <path d="M880 0 L1000 0 L1000 700 L840 700 Q 860 620 905 560 Q 940 500 900 430 Q 860 380 890 300 Q 930 200 880 120 Q 860 60 880 0 Z" fill="url(#map-waves)" />
       <path d="M905 560 Q 860 520 800 500 Q 760 470 790 430 Q 830 400 900 430" fill="#c9d6dc" />
-      {/* Harbour walls */}
+      {/* Breakwater */}
       <path d="M790 430 L 860 400" stroke="#8a8073" strokeWidth="5" strokeLinecap="round" />
       <path d="M800 500 L 870 520" stroke="#8a8073" strokeWidth="5" strokeLinecap="round" />
       <circle cx="864" cy="398" r="6" fill="#fbf9f5" stroke="#8a8073" strokeWidth="2" />
@@ -70,7 +70,7 @@ function MapArt() {
         <path d="M0 300 C 200 290 420 260 620 300 S 820 380 870 360" strokeWidth="1" />
         <path d="M380 0 C 400 160 360 300 420 460 S 520 640 540 700" strokeWidth="1" />
       </g>
-      {/* Old Town lanes */}
+      {/* Old Bazaar lanes */}
       <g stroke="#e0d8cc" strokeWidth="3" strokeLinecap="round">
         <path d="M300 360 L 460 380" />
         <path d="M320 400 L 450 330" />
@@ -86,10 +86,10 @@ function MapArt() {
         </text>
       ))}
       <text x="945" y="220" textAnchor="middle" fontFamily="Cormorant Garamond, serif" fontStyle="italic" fontSize="22" fill="#6f8a97" transform="rotate(90 945 220)">
-        The Sound
+        Caspian Sea
       </text>
       <text x="520" y="676" fontFamily="Cormorant Garamond, serif" fontStyle="italic" fontSize="18" fill="#6f8a97">
-        River Kings
+        Kargan Rud
       </text>
       {/* Compass */}
       <g transform="translate(60 640)">

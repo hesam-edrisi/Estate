@@ -68,7 +68,7 @@ const DISPLAY_SIZES = [
   { label: 'Page title', size: '4.5rem / 72px', cls: 'text-[2.75rem] sm:text-6xl md:text-[4.5rem]', sample: 'Homes for sale' },
   { label: 'Section title', size: '3.5rem / 56px', cls: 'text-[2.5rem] sm:text-5xl md:text-[3.5rem]', sample: 'Newly listed' },
   { label: 'Statement', size: '2.5rem / 40px', cls: 'text-[2rem] sm:text-[2.5rem]', sample: 'One agent, start to finish.' },
-  { label: 'Card title', size: '1.65rem / 26px', cls: 'text-[1.65rem]', sample: '14 Quay Street' },
+  { label: 'Card title', size: '1.65rem / 26px', cls: 'text-[1.65rem]', sample: 'No. 14, Golshan Street' },
 ]
 const SANS_SIZES = [
   { size: '18px', cls: 'text-[18px]', use: 'Nav links' },
@@ -233,7 +233,7 @@ function TypeSection() {
           {SANS_SIZES.map((t) => (
             <li key={t.size} className="grid gap-1 py-3 first:pt-0 last:pb-0 md:grid-cols-[180px_1fr] md:items-baseline">
               <p className="font-mono text-[13px] text-muted">{t.size}</p>
-              <p className={t.cls}>{t.use} — Two minutes to the harbour</p>
+              <p className={t.cls}>{t.use} — Two minutes to the shore</p>
             </li>
           ))}
         </ul>
@@ -579,11 +579,11 @@ function FormsSection() {
     <Section id="forms" eyebrow="Components" title="Form fields" intro="Field wires a label, hint and error to its control with useId, aria-describedby and aria-invalid. Validation is shared with the Worker (src/shared/validation.ts): show errors after the first submit, then on blur.">
       <Specimen name="<Field label hint error optional>{(props) => <Input {...props} />}</Field>" note="Render-prop child receives id, aria-invalid and aria-describedby.">
         <div className="grid gap-6 sm:grid-cols-2">
-          <Field label="Full name">{(p) => <Input {...p} placeholder="Jane Ashby" autoComplete="off" />}</Field>
+          <Field label="Full name">{(p) => <Input {...p} placeholder="Sara Mohammadi" autoComplete="off" />}</Field>
           <Field label="Email" hint="I reply within one working day.">
             {(p) => <Input {...p} type="email" placeholder="you@example.com" autoComplete="off" />}
           </Field>
-          <Field label="Postcode" error="Enter a valid UK postcode, e.g. KP1 2HD.">{(p) => <Input {...p} defaultValue="KP1" />}</Field>
+          <Field label="Postcode" error="Enter a valid Iranian postcode, e.g. 43741-12345.">{(p) => <Input {...p} defaultValue="43741" />}</Field>
           <Field label="Reference" hint="Filled in for you.">{(p) => <Input {...p} disabled value="VW-4K2Q9" readOnly />}</Field>
           <Field label="Enquiry type">
             {(p) => (
@@ -595,7 +595,7 @@ function FormsSection() {
             )}
           </Field>
           <Field label="Phone" optional>
-            {(p) => <Input {...p} type="tel" placeholder="01632 960 418" autoComplete="off" />}
+            {(p) => <Input {...p} type="tel" placeholder="0935 802 3011" autoComplete="off" />}
           </Field>
           <Field label="Message" hint={`${message.length} / 1,000`} optional className="sm:col-span-2">
             {(p) => <Textarea {...p} value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Anything I should know?" />}
@@ -788,8 +788,8 @@ function HeadingsSection() {
           </div>
         </Specimen>
         <Specimen name="<ArrowLink tone='light' />" note="On photos and ink bands, like the hero's featured bar." dark>
-          <ArrowLink to="/homes/14-quay-street" tone="light">
-            Featured · 14 Quay Street
+          <ArrowLink to="/homes/no-14-golshan-street" tone="light">
+            Featured · No. 14, Golshan Street
           </ArrowLink>
         </Specimen>
       </div>

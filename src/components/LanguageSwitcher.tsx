@@ -12,7 +12,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
       type="button"
       data-no-i18n
       onClick={() => setLang(fa ? 'en' : 'fa')}
-      aria-label={fa ? 'Switch to English' : 'تغییر زبان به فارسی'}
+      aria-label={fa ? 'تغییر زبان به انگلیسی' : 'تغییر زبان به فارسی'}
       className={cx(
         'inline-flex h-11 items-center gap-1.5 rounded-full px-2.5 text-[13px] font-medium transition-colors hover:bg-current/10',
         className,

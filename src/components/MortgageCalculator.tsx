@@ -88,7 +88,7 @@ export function MortgageCalculator({ price: initialPrice }: { price: number }) {
             First-time buyer
           </Chip>
           <p className="mt-3 text-[12px] leading-relaxed text-muted">
-            A guide only, on a capital-and-interest basis with England stamp duty rates. Your lender and solicitor will confirm the figures.
+            A guide only, on a capital-and-interest basis with Iranian transfer tax rates. Your bank and the registry office will confirm the figures.
           </p>
         </div>
       </div>

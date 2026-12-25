@@ -4,7 +4,9 @@
 import { faText } from './fa'
 
 const ATTRS = ['placeholder', 'aria-label', 'title', 'alt'] as const
-const SKIP_SELECTOR = 'script,style,noscript,textarea,[data-no-i18n]'
+// Text inside textarea is user content: keep it. Its placeholder is UI: translate it.
+const SKIP_TEXT = 'script,style,noscript,textarea,[data-no-i18n]'
+const SKIP_ATTR = 'script,style,noscript,[data-no-i18n]'
 
 const texts = new Map<Text, string>()
 const attrs = new Map<Element, Map<string, string>>()
@@ -19,7 +21,7 @@ function translatePadded(value: string): string | null {
 
 function skipped(node: Node): boolean {
   const el = node.nodeType === Node.ELEMENT_NODE ? (node as Element) : node.parentElement
-  return !!el?.closest(SKIP_SELECTOR)
+  return !!el?.closest(SKIP_TEXT)
 }
 
 function handleText(node: Text) {
@@ -35,7 +37,7 @@ function handleText(node: Text) {
 }
 
 function handleElement(el: Element) {
-  if (el.matches?.(SKIP_SELECTOR)) return
+  if (el.matches?.(SKIP_ATTR)) return
   for (const name of ATTRS) {
     const cur = el.getAttribute(name)
     if (!cur) continue
@@ -65,7 +67,16 @@ function walk(root: Node) {
   let n = walker.nextNode()
   while (n) {
     if (n.nodeType === Node.TEXT_NODE) handleText(n as Text)
-    else handleElement(n as Element)
+    else {
+      handleElement(n as Element)
+      if ((n as Element).matches?.(SKIP_TEXT)) {
+        // Do not descend into skipped elements, but still walk their siblings.
+        let next = walker.nextNode()
+        while (next && root.contains(next) && (n as Element).contains(next)) next = walker.nextNode()
+        n = next
+        continue
+      }
+    }
     n = walker.nextNode()
   }
 }

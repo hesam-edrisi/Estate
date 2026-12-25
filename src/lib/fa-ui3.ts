@@ -1,0 +1,248 @@
+// Persian (fa) dictionary, part 5: the style guide page (prose only; code names stay as they are).
+export const FA_UI3: Record<string, string> = {
+  'a react-router link styled as a button. use it for navigation; use button for actions.':
+    'یک Link از react-router با ظاهر دکمه. برای جابه‌جایی بین صفحه‌ها از آن استفاده کنید؛ برای کارها از Button استفاده کنید.',
+  'active': 'فعال',
+  'adds to the compare tray, up to three homes; a fourth shows a toast.':
+    'خانه را به نوار مقایسه اضافه می‌کند، تا سه خانه؛ خانه چهارم پیام کوتاه نشان می‌دهد.',
+  'all imagery comes from photos in src/data.ts through photo, so swapping in real photography is one edit.':
+    'همه تصویرها از PHOTOS در src/data.ts و از طریق Photo می‌آیند، پس جایگزینی با عکس‌های واقعی فقط یک ویرایش است.',
+  'area map': 'نقشه منطقه',
+  'badges': 'نشان‌ها',
+  'bare icon button': 'دکمه فقط‌آیکون',
+  'beds, baths, receptions and size with thin icons.': 'اتاق خواب، حمام، پذیرایی و متراژ با آیکون‌های نازک.',
+  'block': 'بلوک',
+  'body copy': 'متن اصلی',
+  'body, ui, nav. eyebrow = 12px, 500, 0.22em tracking, caps.':
+    'متن، رابط و منو. Eyebrow = ۱۲ پیکسل، وزن ۵۰۰، فاصله حروف 0.22em، حروف بزرگ.',
+  'both live on the home page for each listing.': 'هر دو در صفحه خانه هر آگهی دیده می‌شوند.',
+  'brass': 'برنجی',
+  'brass badge, selection': 'نشان برنجی، انتخاب',
+  'brass soft': 'برنجی ملایم',
+  'brief confirmation after a save, compare or copy. announced politely.':
+    'تأیید کوتاه پس از ذخیره، مقایسه یا کپی. با ادب اعلام می‌شود.',
+  'buttons': 'دکمه‌ها',
+  'buttons, inputs, badges': 'دکمه‌ها، ورودی‌ها، نشان‌ها',
+  'card': 'کارت',
+  'card title': 'عنوان کارت',
+  'cards, inputs, raised bands': 'کارت‌ها، ورودی‌ها، نوارهای برجسته',
+  'chips & segmented': 'چیپ‌ها و انتخاب‌های تکه‌ای',
+  'chips toggle filters (aria-pressed); segmented switches between views (a radiogroup with arrow-key navigation and a sliding thumb).':
+    'چیپ‌ها فیلترها را تغییر می‌دهند (aria-pressed)؛ Segmented بین نماها جابه‌جا می‌شود (یک گروه رادیویی با پیمایش کلیدهای جهت و دستگیره لغزان).',
+  'chips, icon buttons, segmented': 'چیپ‌ها، دکمه‌های آیکون، انتخاب تکه‌ای',
+  'click to load': 'برای بارگذاری کلیک کنید',
+  'colour': 'رنگ',
+  'components': 'اجزای رابط',
+  'confirmations, above-asking': 'تأییدها، بالاتر از قیمت درخواستی',
+  'content cards': 'کارت‌های محتوا',
+  'contents': 'فهرست',
+  'cormorant garamond (--font-serif) sets every heading, price and quote through the font-display utility (weight 500, lining figures). dm sans (--font-sans) sets everything else. both load from google fonts in index.html with system fallbacks.':
+    'فونت Cormorant Garamond (--font-serif) همه عنوان‌ها، قیمت‌ها و نقل‌قول‌ها را با کلاس font-display تنظیم می‌کند (وزن ۵۰۰، ارقام هم‌قد). DM Sans (--font-sans) بقیه را تنظیم می‌کند. هر دو از Google Fonts در index.html بارگذاری می‌شوند و فونت‌های جایگزین سیستم را دارند.',
+  'counts up once in view; the full value is always in a screen-reader span.':
+    'یک بار در دید کاربر بالا می‌رود؛ مقدار کامل همیشه در یک span مخصوص صفحه‌خوان است.',
+  'danger': 'خطر',
+  'default icon button': 'دکمه پیش‌فرض آیکون',
+  'demos use ease-out-soft. ken burns is capped at 3s here.':
+    'نمونه‌ها از ease-out-soft استفاده می‌کنند. Ken Burns اینجا حداکثر ۳ ثانیه است.',
+  'design system': 'سیستم طراحی',
+  'style guide': 'راهنمای استایل',
+  'dialogs, toasts, compare tray': 'دیالوگ‌ها، پیام‌های کوتاه، نوار مقایسه',
+  'dialogs, trays, panels': 'دیالوگ‌ها، نوارها، پنل‌ها',
+  'disabled': 'غیرفعال',
+  'disabled icon button': 'دکمه آیکون غیرفعال',
+  'durations': 'مدت‌ها',
+  'each line slides up from a mask, 0.14s apart, then the role widens its tracking.':
+    'هر خط با فاصله ۰٫۱۴ ثانیه از زیر یک ماسک بالا می‌آید، سپس فاصله حروف نقش بیشتر می‌شود.',
+  'easings': 'منحنی‌های حرکت',
+  'elevation': 'ارتفاع و سایه',
+  'empty & loading': 'خالی و در حال بارگذاری',
+  'enquiry type': 'نوع درخواست',
+  'errors, saved heart': 'خطاها، قلب ذخیره',
+  'every list has an empty state with a way out, and slow content gets a skeleton in its final shape.':
+    'هر فهرست یک حالت خالی با راه خروج دارد و محتوای کند اسکلت نهایی‌شکل خود را نشان می‌دهد.',
+  'everything that enters': 'هر چیزی که وارد می‌شود',
+  'eyebrow, serif title up to 4.5rem, and an optional muted lead. pass children for filters or tabs under it.':
+    'Eyebrow، عنوان سریف تا ۴٫۵rem، و یک متن مقدمه کم‌رنگ اختیاری. برای فیلترها یا تب‌های زیر آن children بدهید.',
+  'eyebrows, badges (tracked caps)': 'Eyebrow‌ها، نشان‌ها (حروف بزرگ با فاصله)',
+  'eyebrows, focus ring, accents': 'Eyebrow‌ها، حلقه فوکوس، رنگ تأکید',
+  'fades and lifts content the first time it scrolls into view. wrap cards and blocks, not single words.':
+    'محتوای را اولین بار که با اسکرول به دید می‌آید محو و بالا می‌آورد. کارت‌ها و بلوک‌ها را در آن بپیچید، نه تک‌کلمه‌ها.',
+  'faint': 'کم‌رنگ',
+  'fast': 'سریع',
+  'field wires a label, hint and error to its control with useid, aria-describedby and aria-invalid. validation is shared with the worker (src/shared/validation.ts): show errors after the first submit, then on blur.':
+    'Field برچسب، راهنما و خطا را با useId، aria-describedby و aria-invalid به کنترلش وصل می‌کند. اعتبارسنجی با Worker مشترک است (src/shared/validation.ts): خطاها را بعد از اولین ارسال و سپس هنگام ترک فیلد نشان دهید.',
+  'filled in for you.': 'برای شما پر شده است.',
+  'fixed-ratio frame on a sand well. zoom scales the image when a parent .group is hovered or focused.':
+    'قاب با نسبت ثابت روی زمینه شنی. zoom تصویر را وقتی والد .group هاور یا فوکوس شود بزرگ می‌کند.',
+  'float': 'شناور',
+  'floor plan & calculator': 'نقشه طبقات و ماشین‌حساب',
+  'focus': 'فوکوس',
+  'focused inputs': 'ورودی‌های فوکوس‌شده',
+  'footer': 'فوتر',
+  'form controls, footer': 'کنترل‌های فرم، فوتر',
+  'form fields': 'فیلدهای فرم',
+  'form-level summary under the submit button. error uses role=alert, success role=status.':
+    'خلاصه سطح فرم زیر دکمه ارسال. خطا از role=alert و موفقیت از role=status استفاده می‌کند.',
+  'full-bleed ken burns crossfade through hero_slides every 7s, soft dark overlay, masked name reveal, featured-home bar bottom left, pause button for the slideshow.':
+    'کراس‌فید تمام‌عرض Ken Burns بین HERO_SLIDES هر ۷ ثانیه، پوشش تیره ملایم، نمایش ماسک‌دار نام، نوار خانه ویژه در پایین چپ، دکمه توقف نمایش.',
+  'glass icon button': 'دکمه آیکون شیشه‌ای',
+  'glass icon buttons over a photo': 'دکمه‌های آیکون شیشه‌ای روی عکس',
+  'hairline rules and borders': 'خط‌های نازک و حاشیه‌ها',
+  'headings & links': 'عنوان‌ها و پیوندها',
+  'headings, prices, pull quotes. italic for quotes and the signature.':
+    'عنوان‌ها، قیمت‌ها، نقل‌قول‌ها. برای نقل‌قول و امضا ایتالیک.',
+  'hero': 'هیرو',
+  'hero name': 'نام در هیرو',
+  'hero name reveal': 'نمایش نام در هیرو',
+  'hero slides scale 1.04 → 1.16 and drift while crossfading over 2.2s.':
+    'اسلایدهای هیرو در طول کراس‌فید ۲٫۲ ثانیه‌ای از ۱٫۰۴ به ۱٫۱۶ بزرگ و جابه‌جا می‌شوند.',
+  'hero text reveal': 'نمایش متن هیرو',
+  'hover': 'هاور',
+  'hover and press colour changes': 'تغییر رنگ هاور و فشار',
+  'hover the photo.': 'روی عکس بروید.',
+  'i reply within one working day.': 'ظرف یک روز کاری پاسخ می‌دهم.',
+  'icon right': 'آیکون راست',
+  'illustrated town map with price pins placed by listing.map (0–100 on each axis). pins are buttons; the preview card closes with esc.':
+    'نقشه تصویری شهر با نشانگرهای قیمت که با listing.map (۰ تا ۱۰۰ در هر محور) چیده شده‌اند. نشانگرها دکمه‌اند؛ کارت پیش‌نمایش با Esc بسته می‌شود.',
+  'image wells, neutral badges, hover fill': 'زمینه تصویر، نشان‌های خنثی، رنگ هاور',
+  'ink': 'جوهر',
+  'ink 2': 'جوهر ۲',
+  'ink band with the wordmark, newsletterform (post /api/subscribe), link columns including this style guide, office address and licence line.':
+    'نوار جوهر با نشانه نوشتاری، NewsletterForm (POST /api/subscribe)، ستون‌های پیوند از جمله همین راهنمای استایل، نشانی دفتر و خط مجوز.',
+  'ink icon button': 'دکمه آیکون جوهر',
+  'input and chip borders': 'حاشیه ورودی و چیپ',
+  'italic': 'ایتالیک',
+  'italic serif quote over a hairline, name and detail below.':
+    'نقل‌قول سریف ایتالیک بالای یک خط نازک، نام و توضیح زیر آن.',
+  'journal teaser; large is the featured first post.': 'پیش‌نمایش مقاله؛ حالت large اولین مقاله ویژه است.',
+  'ken burns demo: limestone reception': 'نمونه Ken Burns: پذیرایی سنگی',
+  'labels, facts, chips': 'برچسب‌ها، مشخصات، چیپ‌ها',
+  'leads, prices': 'متن مقدمه، قیمت‌ها',
+  'light': 'روشن',
+  'light variants carry on-dark so the focus ring turns white.':
+    'حالت‌های روشن کلاس on-dark دارند تا حلقه فوکوس سفید شود.',
+  'line': 'خط',
+  'line strong': 'خط پررنگ',
+  'listing card': 'کارت آگهی',
+  'mobile sheet top': 'بالای شیت موبایل',
+  'modal, lightbox, toast': 'مودال، لایت‌باکس، پیام کوتاه',
+  'most surfaces are flat, separated by hairlines. shadows are reserved for things that float above the page.':
+    'بیشتر سطح‌ها تخت‌اند و با خط‌های نازک جدا شده‌اند. سایه فقط برای چیزهایی است که روی صفحه شناورند.',
+  'motion': 'حرکت',
+  "motion is slow and soft: things settle rather than bounce. every animation respects prefers-reduced-motion (motionconfig reducedmotion='user' plus a css override), which keeps fades and drops transforms.":
+    'حرکت کند و ملایم است: اجزا آرام قرار می‌گیرند نه اینکه بالا و پایین بپرند. هر انیمیشن prefers-reduced-motion را رعایت می‌کند (MotionConfig reducedMotion=\'user\' به‌علاوه یک بازنویسی CSS) که محوها را نگه می‌دارد و تبدیل‌ها را حذف می‌کند.',
+  'muted': 'محو',
+  'nav': 'منو',
+  'nav links': 'پیوندهای منو',
+  'neutral': 'خنثی',
+  'no saved homes yet': 'هنوز خانه‌ای ذخیره نشده',
+  'of asking achieved': 'از قیمت درخواستی',
+  "on photos and ink bands, like the hero's featured bar.": 'روی عکس‌ها و نوارهای جوهر، مثل نوار خانه ویژه هیرو.',
+  'one agent, start to finish.': 'یک مشاور، از ابتدا تا انتها.',
+  'one button per action, square-cornered and quiet. use solid for the primary action on a surface, outline for the secondary, ghost inside dense ui, and the light pair on photos and ink bands.':
+    'برای هر کار یک دکمه، با گوشه‌های تیز و آرام. برای کار اصلی روی یک سطح از solid، برای کار دوم از outline، داخل رابط فشرده از ghost و روی عکس‌ها و نوارهای جوهر از جفت روشن استفاده کنید.',
+  'open modal': 'باز کردن مودال',
+  'opens every section. action sits right on desktop and below on mobile.':
+    'همه بخش‌ها را باز می‌کند. action در دسکتاپ راست و در موبایل پایین قرار می‌گیرد.',
+  'overlays behind dialogs and the hero': 'پوشش‌های پشت دیالوگ‌ها و هیرو',
+  'overlays render in a portal, trap focus, close on esc and the scrim, and return focus to the button that opened them.':
+    'پوشش‌ها در یک portal رندر می‌شوند، فوکوس را نگه می‌دارند، با Esc و کلیک روی پس‌زمینه بسته می‌شوند و فوکوس را به دکمه‌ای که بازشان کرد برمی‌گردانند.',
+  'page background': 'پس‌زمینه صفحه',
+  'page title': 'عنوان صفحه',
+  'paper': 'کاغذ',
+  'past sale with asking vs achieved; above asking reads green.': 'فروش گذشته با قیمت درخواستی در برابر قیمت فروش؛ بالاتر از درخواستی سبز است.',
+  'photo & facts': 'عکس و مشخصات',
+  'placeholders and decoration only': 'فقط جای‌نگهدار و تزئین',
+  'props: variant, size, loading, icon, iconright, disabled. renders a native <button type="button">.':
+    'Props: variant، size، loading، icon، iconRight، disabled. یک <button type="button"> بومی رندر می‌کند.',
+  'radius': 'گردی گوشه',
+  'render-prop child receives id, aria-invalid and aria-describedby.':
+    'فرزند render-prop شناسه، aria-invalid و aria-describedby را دریافت می‌کند.',
+  'repayment, loan, interest and stamp duty (lib/mortgage.ts). a guide, not advice.':
+    'قسط، وام، سود و مالیات نقل و انتقال (lib/mortgage.ts). فقط راهنما است، نه توصیه.',
+  'replay': 'پخش دوباره',
+  'replay 1200ms demo': 'پخش دوباره نمونه ۱۲۰۰ms',
+  'replay 160ms demo': 'پخش دوباره نمونه ۱۶۰ms',
+  'replay 280ms demo': 'پخش دوباره نمونه ۲۸۰ms',
+  'replay 600ms demo': 'پخش دوباره نمونه ۶۰۰ms',
+  'replay 9000ms demo': 'پخش دوباره نمونه ۹۰۰۰ms',
+  'replay ken burns demo': 'پخش دوباره نمونه Ken Burns',
+  'replay hero text reveal': 'پخش دوباره نمایش متن هیرو',
+  'replay reveal demo': 'پخش دوباره نمونه Reveal',
+  'reveals on scroll': 'نمایش هنگام اسکرول',
+  'round icon-only action. aria-label is required; pressed sets aria-pressed for toggles.':
+    'کار گرد فقط‌آیکون. aria-label الزامی است؛ pressed برای دکمه‌های کلیدی aria-pressed را تنظیم می‌کند.',
+  'sand': 'شنی',
+  'scrim': 'پرده',
+  'secondary navigation. the arrow nudges on hover.': 'ناوبری ثانویه. فلش هنگام هاور کمی جابه‌جا می‌شود.',
+  'secondary text (aa on paper)': 'متن ثانویه (AA روی کاغذ)',
+  'section title': 'عنوان بخش',
+  'serif': 'سریف',
+  'sheet on mobile, centred card on desktop.': 'در موبایل شیت از پایین و در دسکتاپ کارت وسط‌چین.',
+  'shimmering placeholder (utility class in styles.css).': 'جای‌نگهدار براق (کلاس کمکی در styles.css).',
+  'short uppercase status labels. statustone() maps a listing status to a tone: new → ink, under offer → brass, for sale → light.':
+    'برچسب‌های کوتاه وضعیت با حروف بزرگ. statusTone() وضعیت آگهی را به یک رنگ نگاشت می‌کند: جدید ← جوهر، در حال معامله ← برنجی، فروشی ← روشن.',
+  'show a toast': 'نمایش پیام کوتاه',
+  "shows progress through the valuation flow. completed steps are buttons back to that step; the current one has aria-current='step'.":
+    'پیشرفت در مسیر ارزیابی را نشان می‌دهد. گام‌های کامل‌شده دکمه‌ای برای بازگشت به آن گام‌اند؛ گام فعلی aria-current=\'step\' دارد.',
+  'side cards, sticky forms': 'کارت‌های کناری، فرم‌های چسبان',
+  'single email field with inline success and error, for ink surfaces.':
+    'یک فیلد ایمیل با پیام موفقیت و خطای درون‌خطی، برای سطح‌های جوهر.',
+  'site chrome': 'اجزای ثابت سایت',
+  'slow': 'کند',
+  'slow zoom on hero slides': 'بزرگ‌نمایی آهسته اسلایدهای هیرو',
+  'small icon button': 'دکمه آیکون کوچک',
+  'solid button hover': 'هاور دکمه توپر',
+  'spacing': 'فاصله‌گذاری',
+  'spacing & radii': 'فاصله‌ها و گردی گوشه‌ها',
+  "spacing follows tailwind's 4px grid. sections breathe at 96–128px on desktop; cards sit 32px apart. corners stay small: this is an editorial site, not an app.":
+    'فاصله‌ها از شبکه ۴ پیکسلی Tailwind پیروی می‌کنند. بخش‌ها در دسکتاپ ۹۶ تا ۱۲۸ پیکسل نفس می‌کشند؛ کارت‌ها ۳۲ پیکسل از هم فاصله دارند. گوشه‌ها کوچک می‌مانند: این یک سایت تحریریه‌ای است، نه یک اپ.',
+  'statement': 'گزاره',
+  'states (hover, focus-visible and active forced for display)': 'حالت‌ها (هاور، focus-visible و فعال برای نمایش ثابت شده‌اند)',
+  'stepper': 'نشانگر گام‌ها',
+  'success': 'موفقیت',
+  'surface': 'سطح',
+  'svg plan generated from listing.plan and size. illustrative; replace with real plans when you have them.':
+    'نقشه SVG که از listing.plan و متراژ ساخته می‌شود. تصویری است؛ وقتی نقشه واقعی داشتید جایگزینش کنید.',
+  'switch to english': 'تغییر به انگلیسی',
+  'text, solid buttons, dark bands': 'متن، دکمه‌های توپر، نوارهای تیره',
+  'the main unit of the site. the whole photo and the address link to the home; save and compare are separate buttons that persist in localstorage.':
+    'واحد اصلی سایت. کل عکس و نشانی به خانه پیوند می‌خورند؛ ذخیره و مقایسه دو دکمه جدا هستند که در localStorage می‌مانند.',
+  "the page's single h1, at the top of every inner page, with room for the fixed nav. the title block at the top of this page is a live pageheader.":
+    'تنها h1 صفحه، بالای هر صفحه داخلی، با فضای کافی برای منوی ثابت. بلوک عنوان بالای همین صفحه یک PageHeader زنده است.',
+  'the tokens and components this site is built from, rendered live. change a token in src/styles.css or a component in src/components and this page updates with it.':
+    'توکن‌ها و اجزایی که این سایت از آن‌ها ساخته شده، به‌صورت زنده. یک توکن در src/styles.css یا یک جزء در src/components را تغییر دهید تا این صفحه هم به‌روز شود.',
+  'these render once, in app.tsx, so they are described rather than repeated here.':
+    'این‌ها یک بار در App.tsx رندر می‌شوند، پس اینجا به‌جای تکرار توصیف شده‌اند.',
+  'things that move across': 'چیزهایی که جابه‌جا می‌شوند',
+  'toggle favourite': 'تغییر علاقه‌مندی',
+  'tokens': 'توکن‌ها',
+  'two to four short options. try ← → after focusing one.': 'دو تا چهار گزینه کوتاه. بعد از فوکوس روی یکی، ← → را امتحان کنید.',
+  'underlines, arrows, small moves': 'زیرخط، فلش، حرکت‌های کوچک',
+  'use for multi-select filters and single choices inside forms.': 'برای فیلترهای چندگزینی و انتخاب‌های تکی داخل فرم‌ها.',
+  'variant': 'نوع',
+  'warm paper, ink and one brass accent, in light and dark. the header switch sets the dark class on the html element, which swaps the colour token values below; dark bands (footer, testimonial, hero, menu) use ink and white text and carry the on-dark class so they stay dark and focus rings turn white. ratios are wcag contrast against paper and ink for the light palette; 4.5 or more passes aa for body text.':
+    'کاغذ گرم، جوهر و یک رنگ تأکید برنجی، در حالت روشن و تاریک. کلید هدر کلاس dark را روی عنصر html می‌گذارد و مقادیر توکن‌های رنگ زیر را عوض می‌کند؛ نوارهای تیره (فوتر، نظر مشتری، هیرو، منو) از جوهر و متن سفید استفاده می‌کنند و کلاس on-dark دارند تا تیره بمانند و حلقه فوکوس سفید شود. نسبت‌ها کنتراست WCAG در برابر کاغذ و جوهر برای پالت روشن است؛ ۴٫۵ یا بیشتر برای متن اصلی AA را رد می‌کند.',
+  'with icon': 'با آیکون',
+  'without rule': 'بدون خط',
+  'base': 'پایه',
+  'cards': 'کارت‌ها',
+  'an action that reads as an inline link: clear filters, edit, clear. tone is ink (default), muted or light (on ink surfaces). keeps a 40px tap height.':
+    'کاری که مثل یک پیوند درون‌خطی دیده می‌شود: پاک کردن فیلترها، ویرایش، پاک کردن. tone می‌تواند ink (پیش‌فرض)، muted یا light (روی سطح‌های جوهر) باشد. ارتفاع لمس ۴۰ پیکسلی را نگه می‌دارد.',
+  'floating ink tray when one to three homes are picked for comparison; remove each, clear, or go to /compare. hidden on /compare and here.':
+    'نوار شناور جوهر وقتی یک تا سه خانه برای مقایسه انتخاب شده‌اند؛ هر کدام را حذف کنید، پاک کنید یا به /compare بروید. در /compare و همین‌جا پنهان است.',
+  'heart toggle; glass on photos, default on paper.': 'قلب تغییر وضعیت؛ روی عکس‌ها شیشه‌ای، در حالت پیش‌فرض روی کاغذ.',
+  'save button on a photo': 'دکمه ذخیره روی عکس',
+  'transparent and white over the home hero, solid paper with a hairline once you scroll and on every other page. homes · about · blog left, serif wordmark centre, saved count and contact right; a full-screen menu on mobile with focus trapped.':
+    'روی هیرو صفحه خانه شفاف و سفید، با اسکرول و در بقیه صفحه‌ها کاغذ توپر با یک خط نازک. سمت چپ خانه‌ها · درباره من · مجله، وسط نشانه نوشتاری سریف، سمت راست تعداد ذخیره‌شده‌ها و تماس؛ در موبایل منوی تمام‌صفحه با فوکوس محدود.',
+  'priority loads the photo eagerly (above the fold).': 'priority عکس را فوری بارگذاری می‌کند (بالای صفحه).',
+  'px values used in layouts (tailwind 1 → 32).': 'مقادیر px که در چیدمان‌ها استفاده می‌شوند (Tailwind ۱ ← ۳۲).',
+  'useToast()(message)': 'useToast()(message)',
+  '· ink': '· جوهر',
+  '— two minutes to the shore': '— دو دقیقه تا ساحل',
+  '“calm, straight, and always at the end of the phone.”': '«آرام، روراست و همیشه پشت تلفن.»',
+  '← → keys, thumbnails, captions from photos alt.': 'کلیدهای ← →، تصاویر بندانگشتی، توضیح‌ها از alt در PHOTOS.',
+  '(complete)': '(کامل)',
+  '(not started)': '(شروع نشده)',
+  'you@example.com': 'نام@مثال.com',
+}

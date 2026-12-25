@@ -26,17 +26,16 @@ const pick = (homes: Listing[], score: (l: Listing) => number, dir: 'min' | 'max
 
 const ROWS: Row[] = [
   { label: 'Price', value: (l) => formatPrice(l.price), best: (h) => pick(h, (l) => l.price, 'min') },
-  { label: 'Price per sq ft', value: (l) => formatPrice(Math.round(l.price / l.sqft)), best: (h) => pick(h, (l) => l.price / l.sqft, 'min') },
+  { label: 'Price per m²', value: (l) => formatPrice(Math.round(l.price / l.sqm)), best: (h) => pick(h, (l) => l.price / l.sqm, 'min') },
   { label: 'Est. monthly repayment', value: (l) => `${formatPrice(Math.round(monthlyRepayment(l.price * 0.8, 4.5, 25)))}`, best: (h) => pick(h, (l) => l.price, 'min') },
   { label: 'Area', value: (l) => l.area },
   { label: 'Type', value: (l) => l.type },
   { label: 'Bedrooms', value: (l) => l.beds, best: (h) => pick(h, (l) => l.beds, 'max') },
   { label: 'Bathrooms', value: (l) => l.baths, best: (h) => pick(h, (l) => l.baths, 'max') },
   { label: 'Receptions', value: (l) => l.receptions, best: (h) => pick(h, (l) => l.receptions, 'max') },
-  { label: 'Floor area', value: (l) => `${formatNumber(l.sqft)} sq ft`, best: (h) => pick(h, (l) => l.sqft, 'max') },
-  { label: 'Tenure', value: (l) => l.tenure },
-  { label: 'EPC rating', value: (l) => l.epc, best: (h) => pick(h, (l) => l.epc.charCodeAt(0), 'min') },
-  { label: 'Council tax band', value: (l) => l.councilTax },
+  { label: 'Floor area', value: (l) => `${formatNumber(l.sqm)} m²`, best: (h) => pick(h, (l) => l.sqm, 'max') },
+  { label: 'Deed type', value: (l) => l.tenure },
+  { label: 'Completion certificate', value: (l) => l.permit },
   { label: 'Listed', value: (l) => formatDate(l.listed, { day: 'numeric', month: 'short' }) },
   {
     label: 'Highlights',

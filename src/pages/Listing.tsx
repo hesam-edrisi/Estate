@@ -85,13 +85,12 @@ export function ListingPage() {
 
   const keyFacts: [string, string][] = [
     ['Property type', listing.type],
-    ['Tenure', listing.tenure],
-    ['Floor area', `${formatNumber(listing.sqft)} sq ft · ${Math.round(listing.sqft / 10.764)} m²`],
+    ['Deed type', listing.tenure],
+    ['Floor area', `${formatNumber(listing.sqm)} m²`],
     ['Bedrooms', String(listing.beds)],
     ['Bathrooms', String(listing.baths)],
     ['Receptions', String(listing.receptions)],
-    ['EPC rating', listing.epc],
-    ['Council tax band', listing.councilTax],
+    ['Completion certificate', listing.permit],
     ['Listed', formatDate(listing.listed)],
     ['Postcode', listing.postcode],
   ]

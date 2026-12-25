@@ -7,16 +7,16 @@ export function monthlyRepayment(principal: number, annualRatePct: number, years
   return (principal * r) / (1 - Math.pow(1 + r, -n))
 }
 
-/** England & NI residential stamp duty for a home mover (rates from April 2025). */
+/** Iranian property transfer tax bands for a buyer, in millions of toman. */
 export function stampDuty(price: number, firstTimeBuyer = false) {
-  if (firstTimeBuyer && price <= 500000) {
-    return Math.max(0, Math.min(price, 500000) - 300000) * 0.05
+  if (firstTimeBuyer && price <= 5000) {
+    return Math.max(0, Math.min(price, 5000) - 3000) * 0.05
   }
   const bands: [number, number][] = [
-    [125000, 0],
-    [250000, 0.02],
-    [925000, 0.05],
-    [1500000, 0.1],
+    [1250, 0],
+    [2500, 0.02],
+    [9250, 0.05],
+    [15000, 0.1],
     [Infinity, 0.12],
   ]
   let tax = 0

@@ -2,7 +2,7 @@ const tomanNumber = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 2 })
 
 /**
  * Prices in data are in millions of toman. Show them in billions of toman,
- * or in millions when the amount is under one billion (e.g. price per sq ft).
+ * or in millions when the amount is under one billion (e.g. price per m²).
  */
 export function formatPrice(n: number) {
   if (n >= 1000) return `${tomanNumber.format(n / 1000)} billion toman`

@@ -101,11 +101,6 @@ function layout(listing: Listing): Floor[] {
 const PX = 56
 const M = 34
 
-function feet(m: number) {
-  const totalIn = Math.round(m * 39.3701)
-  return `${Math.floor(totalIn / 12)}′${totalIn % 12}″`
-}
-
 function Door({ r, door }: { r: Room; door: NonNullable<Room['door']> }) {
   const len = 0.8 * PX
   const horiz = door.side === 'top' || door.side === 'bottom'
@@ -211,10 +206,7 @@ function FloorSvg({ floor, scale, title }: { floor: Floor; scale: number; title:
                 {!small && !r.outside && (
                   <>
                     <text x={cx} y={cy + 10} fontSize="11" fill="var(--color-muted)">
-                      {w.toFixed(2)} × {h.toFixed(2)} m
-                    </text>
-                    <text x={cx} y={cy + 24} fontSize="11" fill="var(--color-muted)">
-                      {feet(w)} × {feet(h)}
+                      {`${w.toFixed(2)} × ${h.toFixed(2)} m`}
                     </text>
                   </>
                 )}
@@ -223,7 +215,7 @@ function FloorSvg({ floor, scale, title }: { floor: Floor; scale: number; title:
           })}
       </g>
       <text x={M} y={H - 14} fontFamily="var(--font-sans)" fontSize="12" fill="var(--color-muted)">
-        {floor.name} · approx. {area.toFixed(0)} m² ({Math.round(area * 10.764)} sq ft)
+        {`${floor.name} · approx. ${area.toFixed(0)} m²`}
       </text>
     </svg>
   )
@@ -232,8 +224,8 @@ function FloorSvg({ floor, scale, title }: { floor: Floor; scale: number; title:
 export function FloorPlan({ listing }: { listing: Listing }) {
   const floors = layout(listing)
   const [active, setActive] = useState(floors[0].name)
-  const nominal = floors.reduce((s, f) => s + f.rooms.filter((r) => !r.outside).reduce((a, r) => a + r.w * r.h, 0), 0) * 10.764
-  const scale = Math.min(1.3, Math.max(0.8, Math.sqrt(listing.sqft / nominal)))
+  const nominal = floors.reduce((s, f) => s + f.rooms.filter((r) => !r.outside).reduce((a, r) => a + r.w * r.h, 0), 0)
+  const scale = Math.min(1.3, Math.max(0.8, Math.sqrt(listing.sqm / nominal)))
   const floor = floors.find((f) => f.name === active) ?? floors[0]
 
   return (

@@ -95,7 +95,7 @@ export function ViewingForm({ listing }: { listing: Listing }) {
       <Field label="Phone" error={errors.phone}>
         {(a) => <Input {...a} type="tel" autoComplete="tel" value={values.phone} onChange={(e) => set('phone', e.target.value)} onBlur={blur} />}
       </Field>
-      <Field label="Preferred date" error={errors.date} hint="Monday to Saturday.">
+      <Field label="Preferred date" error={errors.date} hint="Saturday to Thursday. Friday by appointment.">
         {(a) => <Input {...a} type="date" min={todayIso()} value={values.date} onChange={(e) => set('date', e.target.value)} onBlur={blur} />}
       </Field>
       <fieldset aria-describedby={errors.time ? 'viewing-time-error' : undefined}>

@@ -7,10 +7,10 @@ export const FA_UI1: Record<string, string> = {
   'hesam': 'حسام',
   'edrisi': 'ادریسی',
   'estate agent': 'مشاور املاک',
-  'independent estate agent for considered homes by the harbour, the old town and the river.':
-    'مشاور املاک مستقل برای خانه‌های خاص در کنار بندر، بافت قدیمی و رودخانه.',
-  'member of the property ombudsman · client money protected by propertymark':
-    'عضو انجمن آمبودزمن املاک · وجوه مشتریان تحت حمایت پراپرتی مارک',
+  'independent estate agent for considered homes in talesh; by the forest, the old bazaar and the shore.':
+    'مشاور املاک مستقل برای خانه‌های خاص در تالش؛ در کنار جنگل، بازار قدیم و ساحل.',
+  'member of the gilan real estate brokers guild · client money supervised by the estate agents union':
+    'عضو انجمن صنفی مشاوران املاک گیلان · وجوه مشتریان تحت نظارت اتحادیه املاک',
 
   // Nav / app
   'skip to content': 'رفتن به محتوا',
@@ -35,7 +35,7 @@ export const FA_UI1: Record<string, string> = {
   // Hero / home
   'introduction': 'معرفی',
   'featured': 'ویژه',
-  'independent · kingsport': 'مستقل · کینگزپورت',
+  'independent · talesh': 'مستقل · تالش',
   'one agent, from the first visit to the day the keys change hands.':
     'یک مشاور، از اولین بازدید تا روز تحویل کلیدها.',
   'about hesam': 'درباره حسام',
@@ -66,7 +66,6 @@ export const FA_UI1: Record<string, string> = {
   'town': 'شهر',
   'office': 'دفتر',
   'compare': 'مقایسه',
-  'style guide': 'راهنمای استایل',
   'new homes, first': 'خانه‌های جدید، اول از همه',
   'your email address': 'نشانی ایمیل شما',
   'subscribe': 'عضویت',
@@ -111,12 +110,12 @@ export const FA_UI1: Record<string, string> = {
   'removed from saved homes': 'از خانه‌های ذخیره‌شده حذف شد',
 
   // Areas
-  'harbourside': 'کنار بندر',
-  'old town': 'بافت قدیمی',
-  'riverside': 'کنار رودخانه',
-  'parkhill': 'تپه پارک',
-  'parkhill and westcliff': 'تپه پارک و وست‌کلیف',
-  'westcliff': 'وست‌کلیف',
+  'tularud': 'طولارود',
+  'old bazaar': 'بازار قدیم',
+  'riverbank': 'کنار رودخانه',
+  'shahr park': 'پارک شهر',
+  'shahr park and kuhsar': 'پارک شهر و کوهسار',
+  'kuhsar': 'کوهسار',
 
   // Status / type / tenure
   'under offer': 'در حال معامله',
@@ -124,14 +123,12 @@ export const FA_UI1: Record<string, string> = {
   'apartment': 'آپارتمان',
   'penthouse': 'پنت‌هاوس',
   'townhouse': 'خانه شهری',
-  'detached': 'ویلای مستقل',
-  'semi-detached': 'ویلای نیمه‌مستقل',
-  'terraced': 'خانه ردیفی',
+  'villa': 'ویلا',
   'cottage': 'کلبه',
   'other': 'سایر',
-  'freehold': 'مالکیت مطلق',
-  'leasehold': 'اجاره بلندمدت',
-  'share of freehold': 'سهم از مالکیت مطلق',
+  'single-page deed': 'سند تک‌برگ',
+  'booklet deed': 'سند منگنه‌ای',
+  'pre-sale contract': 'قولنامه‌ای',
 
   // Listing page
   'home not found': 'خانه پیدا نشد',
@@ -151,12 +148,13 @@ export const FA_UI1: Record<string, string> = {
   'you may also like': 'شاید بپسندید',
   'similar homes': 'خانه‌های مشابه',
   'property type': 'نوع ملک',
-  'tenure': 'نوع مالکیت',
+  'deed type': 'نوع سند',
+  'completion certificate': 'پایان‌کار',
+  'has completion certificate': 'دارد',
+  'in progress': 'در حال اقدام',
   'floor area': 'زیربنا',
   'bathrooms': 'حمام',
   'receptions': 'اتاق پذیرایی',
-  'epc rating': 'رتبه انرژی (EPC)',
-  'council tax band': 'رده عوارض شهرداری',
   'listed': 'تاریخ ثبت',
   'postcode': 'کد پستی',
   'address': 'نشانی',
@@ -184,8 +182,24 @@ export const FA_UI1: Record<string, string> = {
   'nothing sold here yet': 'هنوز فروشی در این منطقه ثبت نشده',
   'want to know what yours would achieve?': 'می‌خواهید بدانید خانه شما چه قیمتی می‌گیرد؟',
   'request a valuation': 'درخواست ارزیابی',
-  'sold in old town, 2026': 'فروش در بافت قدیمی، ۲۰۲۶',
-  'bought in harbourside, 2025': 'خرید در کنار بندر، ۲۰۲۵',
-  'sold in westcliff, 2026': 'فروش در وست‌کلیف، ۲۰۲۶',
-  'sold in riverside, 2025': 'فروش در کنار رودخانه، ۲۰۲۵',
+  'sold in old bazaar, 2026': 'فروش در بازار قدیم، ۲۰۲۶',
+  'bought in tularud, 2025': 'خرید در طولارود، ۲۰۲۵',
+  'sold in kuhsar, 2026': 'فروش در کوهسار، ۲۰۲۶',
+  'sold in riverbank, 2025': 'فروش در کنار رودخانه، ۲۰۲۵',
+
+  // Remaining UI fragments and labels
+  'or call': 'یا تماس با',
+  'view all': 'مشاهده همه',
+  'photos': 'عکس‌ها',
+  '· from': '· از',
+  '· approx.': '· حدود',
+  'featured ·': 'ویژه ·',
+  'no saved homes yet': 'هنوز خانه‌ای ذخیره نشده',
+  'previous step': 'گام قبلی',
+  'next step': 'گام بعدی',
+  'loading listing': 'در حال بارگذاری آگهی',
+  'instagram': 'اینستاگرام',
+  '0935 802 3011': '۰۹۳۵ ۸۰۲ ۳۰۱۱',
+  'whatsapp': 'واتس‌اپ',
+  'telegram': 'تلگرام',
 }

@@ -10,7 +10,7 @@ export function Facts({ listing, className, showReceptions = false }: { listing:
     { icon: BedDouble, label: `${listing.beds} bed${listing.beds === 1 ? '' : 's'}` },
     { icon: Bath, label: `${listing.baths} bath${listing.baths === 1 ? '' : 's'}` },
     ...(showReceptions ? [{ icon: Sofa, label: `${listing.receptions} reception${listing.receptions === 1 ? '' : 's'}` }] : []),
-    { icon: Maximize2, label: `${formatNumber(listing.sqft)} sq ft` },
+    { icon: Maximize2, label: `${formatNumber(listing.sqm)} m²` },
   ]
   return (
     <ul className={cx('flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] text-muted', className)}>

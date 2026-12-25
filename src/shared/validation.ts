@@ -5,7 +5,7 @@ export type FieldErrors = Record<string, string>
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 const PHONE = /^[+()\d\s-]{7,20}$/
-const POSTCODE = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i
+const POSTCODE = /^\d{5}-?\d{5}$/
 
 const str = (v: unknown) => (typeof v === 'string' ? v.trim() : '')
 
@@ -33,7 +33,7 @@ export function validateViewing(input: Record<string, unknown>, today = new Date
     const d = new Date(date + 'T12:00:00')
     const start = new Date(today.getFullYear(), today.getMonth(), today.getDate())
     if (Number.isNaN(d.getTime()) || d < start) errors.date = 'Choose a date from today onwards.'
-    else if (d.getDay() === 0) errors.date = 'Sunday viewings are by appointment; call the office.'
+    else if (d.getDay() === 5) errors.date = 'Friday viewings are by appointment; call the office.'
   }
   if (!VIEWING_TIMES.includes(str(input.time) as (typeof VIEWING_TIMES)[number])) errors.time = 'Choose a time of day.'
   if (str(input.message).length > 1000) errors.message = 'Keep your message under 1,000 characters.'
@@ -53,7 +53,7 @@ export function validateValuationStep(step: number, input: Record<string, unknow
   const errors: FieldErrors = {}
   if (step === 0) {
     if (str(input.address).length < 4) errors.address = 'Enter the first line of the address.'
-    if (!POSTCODE.test(str(input.postcode))) errors.postcode = 'Enter a valid UK postcode, e.g. KP1 2HD.'
+    if (!POSTCODE.test(str(input.postcode))) errors.postcode = 'Enter a valid Iranian postcode, e.g. 43741-12345.'
   }
   if (step === 1) {
     if (!str(input.propertyType)) errors.propertyType = 'Choose a property type.'
